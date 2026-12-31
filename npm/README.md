@@ -5,13 +5,13 @@
 ## 安装
 
 ```bash
-npm install -g agent-channel
+npm install -g @gambn/agent-channel
 ```
 
 或直接试用：
 
 ```bash
-npx agent-channel
+npx @gambn/agent-channel
 ```
 
 支持 Windows x64、Linux x64、macOS x64 / Apple 芯片。需要 Node.js 18 及以上。

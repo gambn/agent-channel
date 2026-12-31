@@ -1,5 +1,5 @@
 {
-  "name": "agent-channel",
+  "name": "@gambn/agent-channel",
   "version": "0.1.7",
   "description": "本地通道代理：让 Agent 与浏览器调用海外 AI 模型的 API",
   "license": "MIT",

@@ -183,8 +183,8 @@ python3.12 -m venv .venv
 **C. npm（跨平台，需 Node.js ≥ 18）**
 
 ```bash
-npm install -g agent-channel
-agent-channel              # 桌面模式；也可 npx agent-channel 直接试用
+npm install -g @gambn/agent-channel
+agent-channel              # 桌面模式；也可 npx @gambn/agent-channel 直接试用
 ```
 
 首次运行会从仓库 Releases 下载当前平台的官方包（约 30 MB）并校验 SHA-256，缓存在本机；之后离线可用。卸载 npm 包不会删除 `~/.agent_channel` 里的配置与内核。支持 Windows x64、Linux x64、macOS x64 / Apple 芯片。

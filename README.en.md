@@ -184,8 +184,8 @@ Three notes (all code facts):
 **C. npm (cross-platform, requires Node.js ≥ 18)**
 
 ```bash
-npm install -g agent-channel
-agent-channel              # desktop mode; try it with npx agent-channel
+npm install -g @gambn/agent-channel
+agent-channel              # desktop mode; try it with npx @gambn/agent-channel
 ```
 
 The first run downloads the official package for your platform from the repository Releases (about 30 MB) and verifies its SHA-256, then caches it locally; later runs work offline. Uninstalling the npm package leaves `~/.agent_channel` untouched. Supports Windows x64, Linux x64 and macOS x64 / Apple silicon.
