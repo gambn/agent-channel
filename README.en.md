@@ -6,7 +6,7 @@ It is built on the **sing-box** kernel. It opens a proxy port on `127.0.0.1:2084
 
 **This tool does not provide, bundle or recommend any nodes or subscriptions.** You need to bring your own working node links or subscription URL.
 
-- A single sing-box 1.14.3 kernel, zero local compilation (the official prebuilt binaries are used)
+- A single sing-box 1.14.12 kernel, zero local compilation (the official prebuilt binaries are used)
 - Python 3.10+, **zero runtime dependencies** (standard library only)
 - Two shells sharing one kernel: a CLI (for agents and scripts) and a local web panel (for humans)
 - Zero privileges: it only writes the HKCU system proxy — no drivers, no routing table changes
@@ -113,7 +113,7 @@ The probe is sent through the node's exit, so the geolocation service sees the *
 
 ### Windows: Installer (recommended)
 
-> Installers and zip builds are downloaded from the repository [Releases](https://github.com/gambn/agent-channel/releases) page; if that release ships no binaries, build locally per §10 (`python packaging/build.py`, the kernel manifest is pinned to v1.14.3).
+> Installers and zip builds are downloaded from the repository [Releases](https://github.com/gambn/agent-channel/releases) page; if that release ships no binaries, build locally per §10 (`python packaging/build.py`, the kernel manifest is pinned to v1.14.12).
 
 1. Double-click `agent-channel-0.1.1-setup.exe`;
 2. Walk through the wizard (install directory, desktop shortcut, start-with-Windows are optional);
@@ -181,6 +181,15 @@ Three notes (all code facts):
 - macOS may ask for "network" permission on first run; Linux's system proxy (`gsettings`) only applies to desktops that follow the GNOME proxy convention (GNOME / Cinnamon / MATE) — on KDE etc. point the proxy at `127.0.0.1:20849` manually.
 - Kernel download goes through `api.github.com`; networks that cannot reach GitHub must solve that first (same as Windows).
 
+**C. npm (cross-platform, requires Node.js ≥ 18)**
+
+```bash
+npm install -g agent-channel
+agent-channel              # desktop mode; try it with npx agent-channel
+```
+
+The first run downloads the official package for your platform from the repository Releases (about 30 MB) and verifies its SHA-256, then caches it locally; later runs work offline. Uninstalling the npm package leaves `~/.agent_channel` untouched. Supports Windows x64, Linux x64 and macOS x64 / Apple silicon.
+
 ### Configuring a node (three steps)
 
 1. In "Node configuration", pick one input shape and fill it in: **single node link** / **subscription URL** / **import JSON**;
@@ -216,7 +225,7 @@ agent-channel test                                test connectivity to overseas 
 agent-channel benchmark --sub <URL>               benchmark (--node for one node, --json for JSON output)
 agent-channel config                              show config (redacted by default, --reveal for full)
 agent-channel core list                           list available official kernel versions
-agent-channel core install v1.14.3                install a specific kernel version
+agent-channel core install v1.14.12                install a specific kernel version
 agent-channel ui                                  open the control panel
 ```
 

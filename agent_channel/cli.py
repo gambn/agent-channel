@@ -411,7 +411,7 @@ def build_parser() -> argparse.ArgumentParser:
         "list", help="列出官方可用内核版本（+ 表示本平台可装）"
     ).set_defaults(func=_cmd_core_list)
     p_core_install = core_sub.add_parser("install", help="安装内核（缺省为最新版）")
-    p_core_install.add_argument("version", nargs="?", help="如 v1.14.3；缺省安装最新版")
+    p_core_install.add_argument("version", nargs="?", help="如 v1.14.12；缺省安装最新版")
     p_core_install.set_defaults(func=_cmd_core_install)
 
     p_ui = sub.add_parser("ui", help="启动人类用的控制面板")

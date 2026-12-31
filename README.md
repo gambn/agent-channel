@@ -6,7 +6,7 @@
 
 **本工具不提供、不内置任何节点或订阅**，需要你自己准备好可用的节点链接或订阅地址。
 
-- 单一 sing-box 1.14.3 内核，零本地编译（用官方预编译文件）
+- 单一 sing-box 1.14.12 内核，零本地编译（用官方预编译文件）
 - Python 3.10+，**运行时零第三方依赖**（纯标准库）
 - 双壳共享内核：CLI（Agent / 脚本用）+ 本地 Web 面板（人用）
 - 零权限：只写 HKCU 系统代理，不装驱动、不动路由表
@@ -113,7 +113,7 @@ export HTTPS_PROXY=http://127.0.0.1:20849
 
 ### Windows：用安装包（推荐）
 
-> 安装包与 zip 产物在仓库 [Releases](https://github.com/gambn/agent-channel/releases) 页下载；若该版本未附带产物，按 §十 自行打包（`python packaging/build.py`，内核清单已钉 v1.14.3）。
+> 安装包与 zip 产物在仓库 [Releases](https://github.com/gambn/agent-channel/releases) 页下载；若该版本未附带产物，按 §十 自行打包（`python packaging/build.py`，内核清单已钉 v1.14.12）。
 
 1. 双击 `agent-channel-0.1.1-setup.exe`；
 2. 按向导走完（可选安装目录、桌面快捷方式、是否开机自启）；
@@ -180,6 +180,15 @@ python3.12 -m venv .venv
 - macOS 首次运行可能要给终端「网络」权限；Linux 的系统代理（`gsettings`）只对遵循 GNOME 代理规范的桌面生效（GNOME / Cinnamon / MATE），KDE 等需手动把代理指向 `127.0.0.1:20849`。
 - 内核下载走 `api.github.com`，无法访问 GitHub 的网络需先解决（与 Windows 相同）。
 
+**C. npm（跨平台，需 Node.js ≥ 18）**
+
+```bash
+npm install -g agent-channel
+agent-channel              # 桌面模式；也可 npx agent-channel 直接试用
+```
+
+首次运行会从仓库 Releases 下载当前平台的官方包（约 30 MB）并校验 SHA-256，缓存在本机；之后离线可用。卸载 npm 包不会删除 `~/.agent_channel` 里的配置与内核。支持 Windows x64、Linux x64、macOS x64 / Apple 芯片。
+
 ### 配置节点（三步）
 
 1. 在面板「节点配置与管理」里选一种输入形态填进去：**单节点链接** / **订阅链接** / **导入 JSON**；
@@ -215,7 +224,7 @@ agent-channel test                                测试海外 AI 接口连通�
 agent-channel benchmark --sub <订阅链接>           测速（--node 测单节点，--json 出 JSON）
 agent-channel config                              查看配置（默认脱敏，--reveal 看完整）
 agent-channel core list                           列出官方可选内核版本
-agent-channel core install v1.14.3                安装指定版本内核
+agent-channel core install v1.14.12                安装指定版本内核
 agent-channel ui                                  启动控制面板
 ```
 

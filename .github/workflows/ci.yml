@@ -36,3 +36,10 @@ jobs:
       # 类型检查与本地发版口径一致（本机用同一个版本跑 0/0）
       - name: 类型检查
         run: npx --yes pyright@1.1.400
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: npm 启动器测试
+        run: npm test --prefix npm

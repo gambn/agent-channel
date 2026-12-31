@@ -766,3 +766,19 @@ def test_dirty_check_ignores_filemode_noise():
         os.environ.pop("AGENT_CHANNEL_BUILD_DIRTY", None)
         build._build_dirty()
     assert seen == [["-c", "core.fileMode=false", "status", "--porcelain"]], seen
+
+
+def test_npm_package_metadata_matches_app_version():
+    """npm 包版本必须与 pyproject 一致，入口与随包平台清单保持一致。"""
+    import json
+    import re
+
+    root = Path(__file__).resolve().parent.parent
+    pkg = json.loads((root / "npm" / "package.json").read_text(encoding="utf-8"))
+    text = (root / "pyproject.toml").read_text(encoding="utf-8")
+    match = re.search(r'^version\s*=\s*"([^"]+)"', text, re.M)
+    assert match is not None
+    version = match.group(1)
+    assert pkg["version"] == version
+    assert pkg["bin"] == {"agent-channel": "bin/agent-channel.js"}
+    assert "files" in pkg and "checksums.json" in pkg["files"]

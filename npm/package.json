@@ -1,0 +1,36 @@
+{
+  "name": "agent-channel",
+  "version": "0.1.7",
+  "description": "本地通道代理：让 Agent 与浏览器调用海外 AI 模型的 API",
+  "license": "MIT",
+  "bin": {
+    "agent-channel": "bin/agent-channel.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "checksums.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "prepack": "node scripts/sync-checksums.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ],
+  "homepage": "https://github.com/gambn/agent-channel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gambn/agent-channel.git"
+  }
+}

@@ -526,7 +526,7 @@ def is_version_installable(assets: list[dict[str, Any]]) -> bool:
 
 
 def install_core(version: str | None = None) -> dict[str, Any]:
-    """安装内核：version 为空取官方最新版，否则安装指定版本（如 v1.14.3）。"""
+    """安装内核：version 为空取官方最新版，否则安装指定版本（如 v1.14.12）。"""
     if version:
         wanted = version.strip().lower().lstrip("v")
         match = next(

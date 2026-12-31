@@ -75,120 +75,120 @@ if str(ROOT) not in sys.path:
 # 版本须等于**发布时的官方最新稳定版**；发布前跑该用例（并对照 /releases/latest）。
 CORE_MANIFEST: dict[str, dict] = {
     "windows-amd64": {
-        "version": "1.14.3",
+        "version": "1.14.12",
         "url": "https://github.com/SagerNet/sing-box/releases/download/"
-        "v1.14.3/sing-box-1.14.3-windows-amd64.zip",
-        "archive_sha256": "d8b86ef58936dba9230ec6a57ffa4243933f3c14ef4809828b6c553440ed1518",
+        "v1.14.12/sing-box-1.14.12-windows-amd64.zip",
+        "archive_sha256": "9ac21f14aa2b5e7c9f93109959403fcdbce16932af774e134c34f0ee0da89a47",
         "files": {
-            "sing-box.exe": "5c19bb3f8c12d4e85b3d47fe63123a7624b314b58dd7a8e32f51004f1c4d2faf",
-            "libcronet.dll": "3217c6260fbca5f16072e0b79735742f40109a63bb0ff88fd6b96dd6b54a2928",
+            "sing-box.exe": "a6537f3611a5b3859569d4669cc25668d6989d90b2345782e8b94754a7fd168c",
+            "libcronet.dll": "605af9efeb8daeab3926f6c3f34e0f075edf31645e2952be2e2a5dca13a97fc2",
             "LICENSE": "bb3805862b583aee73ad6f7805ec634747a37257a637a3069857843f05ea589c",
         },
     },
-# ---- 以下条目与 windows-amd64 同版（v1.14.3），哈希取自官方归档 ----
+# ---- 以下条目与 windows-amd64 同版（v1.14.12），哈希取自官方归档 ----
     "windows-386": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-windows-386.zip",
-        "archive_sha256": "8706eeca87cbca2fc9eee704948e8b5a27ea66056fedac0caa063ccedf1acab5",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-windows-386.zip",
+        "archive_sha256": "8688c26dd84dab907dd397624ddbced52d87cc4a2f6ff756e1b8d00b3a7e3802",
         "files": {
             "LICENSE": "bb3805862b583aee73ad6f7805ec634747a37257a637a3069857843f05ea589c",
-            "sing-box.exe": "9091bc68a2ac86f75602456268e3db58b675068c7b3a0110051b762544587c17",
+            "sing-box.exe": "ec03b3dbdbb2a5118cb3cb4260be923c93b024ac025c96a4034af4af727034d4",
         },
     },
     "windows-arm64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-windows-arm64.zip",
-        "archive_sha256": "195b35424c6e3f5913954c7f08c5d8ba2d2199f6d18eb27a3972a5a29cdaa78c",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-windows-arm64.zip",
+        "archive_sha256": "06d435793cb06700ce52d8bcc09afbe8107265fc7e7ff733d612bc20720273ee",
         "files": {
             "LICENSE": "bb3805862b583aee73ad6f7805ec634747a37257a637a3069857843f05ea589c",
-            "libcronet.dll": "a75a1b99a7e31802cf67ee14763e5cb9db6a24aaf7062f86c49f2fc1c030fcf0",
-            "sing-box.exe": "db11afc05195e2e6484830a0a62050a22b3d488e080bfa8e21023e55ca3153d4",
+            "libcronet.dll": "166e17e0bbc5ae7c86e83628caf8157d02d88cc5009d9a25f41ea8331792a328",
+            "sing-box.exe": "5de65d015b26d8bfb2f9d200f4753c25a4fbc264427533ed9eaeb14ca65ffda1",
         },
     },
 # ---- darwin ----
     "darwin-amd64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-darwin-amd64.tar.gz",
-        "archive_sha256": "6d002b74d03b478547349cc10af89e007868596e5aa931816d45da9f544715a9",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-darwin-amd64.tar.gz",
+        "archive_sha256": "e98badddfa0b9fb19dd877dcf2c880cdd8c45974372abd4ef14b747643e6610b",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "4d63d13fe7516a5d0a76c764095238f9d51ada7bfa5d18cf5030ca3032882c68",
+            "sing-box": "512056e38ded7237a169611d27a7c547cb46fdef450064800af0e782da820260",
         },
     },
     "darwin-arm64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-darwin-arm64.tar.gz",
-        "archive_sha256": "0360ce634a04c26a6b4fd957517987bb4f6c8950f63435ce3c5af2fcae5860c5",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-darwin-arm64.tar.gz",
+        "archive_sha256": "3adef96d98ba1801b4f6af092a43f98d72bfffd773ce5b8a1e1f3b6f055c5e82",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "28b7200074d6380006acc4f035a404c8af3dceb65dd92d7386ed92c9224e08a2",
+            "sing-box": "031dab3f8884f668a74c3117e94f5dc1af01130ee6034b1a3a358fbc39e06345",
         },
     },
 # ---- linux ----
     "linux-386": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-386.tar.gz",
-        "archive_sha256": "92dad4663615d2cb30fb8feba48787e8529b1940004341712b0d0d4548cb42ff",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-386.tar.gz",
+        "archive_sha256": "8c4c60239435cd2ed97603cb80bce36d4ad4121216d7187f533c5ba1bebab472",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "9d31fa328e6a5c3661d47606d06348b55f3c9bfb06ad4f587abd94faa51282d2",
+            "sing-box": "2ff27dd55a813e04cc681141ea4be2d5a638565b68f21ce25a3cf4c3990382ec",
         },
     },
     "linux-amd64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-amd64.tar.gz",
-        "archive_sha256": "e2bdf179c15a3652955dc44867e33ca0965c9c9b91b34267dcc5a5d639a5feee",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-amd64.tar.gz",
+        "archive_sha256": "46c37c49897680f296d2af2b142ddc02fce6f9db139ffbf51b61389f6c22be2a",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "libcronet.so": "23109c55b08829bb1a68682a61a64852b1bbf243753b153cbd8f6e4ea2c05294",
-            "sing-box": "768d31fa7f68debc067bb4626539498a1e8751d36a7b99e1a54bee6a23815f93",
+            "libcronet.so": "fcc7c263c15e4276a315dc094f584f8737874387d06830fd9c29e3acf7a44aa9",
+            "sing-box": "e65b2468a3da341e2e12f0497014d3ce8456d512483f512f4e629721e61ebe0c",
         },
     },
     "linux-armv6": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-armv6.tar.gz",
-        "archive_sha256": "63d91abdde9b9de2d1ef9d607d17779e4d9b4c23bef0ffa06bbb8bacb82311f2",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-armv6.tar.gz",
+        "archive_sha256": "a328f1ac24a4ed3a4c041611343573b086d3a3be5c2b04d49688338bde75bc27",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "d9ebdefdfffe6a5a669247c054e5253fede673448c7b272af38a9c5ed4ef8632",
+            "sing-box": "8897c915128c33e3d538417b62091f16acfe55a850344966b451e3cd1548419e",
         },
     },
     "linux-armv7": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-armv7.tar.gz",
-        "archive_sha256": "8e81ee6bc1db6fec6e0342360e1de7bfabecec8d2e9c480a3563d129f84fb034",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-armv7.tar.gz",
+        "archive_sha256": "e6413c47871d8890d3b4bb8325655022681eb69b23a0d1eda4712a93ac430ed6",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "4741c001add6c4bbfac41631846ca5edb9e194eea1983d2c865cbf70796142f8",
+            "sing-box": "814b57e3418c673392475eec06b1b3b8eda553d7f0270d398bfba6e191f323b0",
         },
     },
     "linux-arm64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-arm64.tar.gz",
-        "archive_sha256": "29dae24d76bea3bc62d07dd3e60cfc12003de7debbd6b768df9be9c68360174e",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-arm64.tar.gz",
+        "archive_sha256": "7dcf7445d816d8a0069255625a70836bb1ff5750c7422d8a13ce74c0a3a19ff6",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "libcronet.so": "3c1fcfcb56261a4b318ffb6d2227b9726782edb5a894e74db2b534406db62498",
-            "sing-box": "299f9f6080d9c43504714ddddae6aa9b853d430ccfc816c456a73613b5455689",
+            "libcronet.so": "9633c2d0e1e4a41d9ba5da72810d87d6211e12cb6ce126ed5043f288023196b9",
+            "sing-box": "25f3bfbd90da712229163f835ad8e786cf530453e6ea63bbeba838fd1a0cd586",
         },
     },
     "linux-riscv64": {
-        "version": "1.14.3",
-        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.3/"
-        "sing-box-1.14.3-linux-riscv64.tar.gz",
-        "archive_sha256": "fe3620f67cac8e8d69f911116e255cb4e301fe2883cecd4b478cbe5dd97e2ba8",
+        "version": "1.14.12",
+        "url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.12/"
+        "sing-box-1.14.12-linux-riscv64.tar.gz",
+        "archive_sha256": "711b433564fe8a7ee69d85b556faf2a10da88066f4946b815961a0357d7de918",
         "files": {
             "LICENSE": "650d5e3b99a446fb38e820fa87a49562e0c79eab868fff58618ac487a58e554c",
-            "sing-box": "5e4a9432fd381bf8a51ccde9cd89231582d9e9ba199fcc5b2b55649e9e9a88c5",
+            "sing-box": "4e54f45d8e8a0f7fd0d3483b76a0bf64faf08720025bbc26b6da1d9fde79f319",
         },
     },
 }
