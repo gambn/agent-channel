@@ -42,4 +42,4 @@ jobs:
           node-version: "22"
 
       - name: npm 启动器测试
-        run: npm test --prefix npm
+        run: node --test npm/test/launcher.test.js
